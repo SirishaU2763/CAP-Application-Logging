@@ -1,0 +1,24 @@
+{
+  "label": "CDS Graphical Modeler",
+  "level": "info",
+  "message": "Start Logging in Log Level: <info>",
+  "time": "2026-07-15T05:10:04.608Z"
+}
+{
+  "label": "CDS Graphical Modeler",
+  "level": "info",
+  "message": "Full Logs can be found in the </home/user/.vscode/data/logs/20260715T024258/exthost2/SAPSE.vscode-wing-cds-editor-bas> folder",
+  "time": "2026-07-15T05:10:04.608Z"
+}
+{
+  "label": "CDS Graphical Modeler",
+  "level": "info",
+  "message": "Congratulations, your extension 'CDS Graphical Modeler' is now active!",
+  "time": "2026-07-15T05:10:04.609Z"
+}
+{
+  "label": "CDS Graphical Modeler",
+  "level": "error",
+  "message": "Error: ENOENT: no such file or directory, open '/extbin/globals/bun/global/install/node_modules/@sap/cds\ncds.root: /local/source/openvscode-server\nnpm root -l: /local/source/openvscode-server/node_modules\nnpm root -g: /home/user/.node_modules_global/lib/node_modules\nNode.js: 22.13.1\n\n ELSPROBLEMS reported by npm ls. Run npm install to fix dependency problems, then rerun cds version./common.cds'",
+  "time": "2026-07-15T08:35:47.192Z"
+}

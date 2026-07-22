@@ -1,0 +1,5 @@
+ID;name;email;phoneNo;gender
+1;John Doe;john.doe@example.com;1234567890;Male
+2;Jane Smith;jane.smith@example.com;0987654321;Female
+3;Alice Johnson;alice.j@example.com;5550101010;Female
+4;Bob Brown;bob.brown@example.com;5550121212;Male

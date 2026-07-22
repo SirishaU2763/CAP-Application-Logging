@@ -1,0 +1,106 @@
+{
+  "exception": "The token expired, was revoked, or the token ID is incorrect. Please log back in to re-authenticate.\n",
+  "label": "Cloud Foundry Tools.loginTargetView",
+  "level": "error",
+  "message": "getTarget failed",
+  "time": "2026-07-07T04:50:13.665Z"
+}
+{
+  "envPath": {
+    "$mid": 1,
+    "fsPath": "/home/user/projects/WithHana/gen/db/.env",
+    "path": "/home/user/projects/WithHana/gen/db/.env",
+    "scheme": "file"
+  },
+  "error": "Could not create the entity since Service broker error: Service broker hana-broker failed with: Can not create service instance 'WithHana-hdi': There is no database available. Ensure that you have a database available in space 'dev' within organization '7491042etrial'., consider deleting it using the 'cf delete-service WithHana-hdi command'.",
+  "label": "Cloud Foundry Tools.cfViewCommands",
+  "level": "error",
+  "message": "cmdBindLocal exception thrown",
+  "service": [
+    {
+      "allowCreate": {
+        "name": "WithHana-hdi",
+        "plan": "hdi-shared",
+        "serviceName": "hana",
+        "tag": "mta-resource-name:WithHana-db"
+      },
+      "name": "hanatrial,hana",
+      "plan": "hdi-shared",
+      "prompt": "Select a service instance",
+      "serviceKeyName": "SharedDevKey",
+      "serviceKeyParam": {
+        "permissions": [
+          "development"
+        ]
+      },
+      "tag": "mta-resource-name:WithHana-db"
+    }
+  ],
+  "time": "2026-07-07T04:53:33.193Z"
+}
+{
+  "envPath": {
+    "$mid": 1,
+    "fsPath": "/home/user/projects/WithHana/gen/db/.env",
+    "path": "/home/user/projects/WithHana/gen/db/.env",
+    "scheme": "file"
+  },
+  "error": "Error: Binding Service WithHana-hdi failed \n: Service instance 'WithHana-hdi' not found: Service instance 'WithHana-hdi' failed to be created. Error: Service broker error: Service broker hana-broker failed with: Can not create service instance 'WithHana-hdi': There is no database available. Ensure that you have a database available in space 'dev' within organization '7491042etrial'.",
+  "label": "Cloud Foundry Tools.cfViewCommands",
+  "level": "error",
+  "message": "cmdBindLocal exception thrown",
+  "service": [
+    {
+      "allowCreate": {
+        "name": "WithHana-hdi",
+        "plan": "hdi-shared",
+        "serviceName": "hana",
+        "tag": "mta-resource-name:WithHana-db"
+      },
+      "name": "hanatrial,hana",
+      "plan": "hdi-shared",
+      "prompt": "Select a service instance",
+      "serviceKeyName": "SharedDevKey",
+      "serviceKeyParam": {
+        "permissions": [
+          "development"
+        ]
+      },
+      "tag": "mta-resource-name:WithHana-db"
+    }
+  ],
+  "time": "2026-07-07T05:01:12.248Z"
+}
+{
+  "envPath": {
+    "$mid": 1,
+    "fsPath": "/home/user/projects/WithHana/gen/db/.env",
+    "path": "/home/user/projects/WithHana/gen/db/.env",
+    "scheme": "file"
+  },
+  "error": "Could not create the entity since Service broker error: Service broker hana-broker failed with: Can not create service instance 'WithHana-hdi': There is no database available. Ensure that you have a database available in space 'dev' within organization '7491042etrial'., consider deleting it using the 'cf delete-service WithHana-hdi command'.",
+  "label": "Cloud Foundry Tools.cfViewCommands",
+  "level": "error",
+  "message": "cmdBindLocal exception thrown",
+  "service": [
+    {
+      "allowCreate": {
+        "name": "WithHana-hdi",
+        "plan": "hdi-shared",
+        "serviceName": "hana",
+        "tag": "mta-resource-name:WithHana-db"
+      },
+      "name": "hanatrial,hana",
+      "plan": "hdi-shared",
+      "prompt": "Select a service instance",
+      "serviceKeyName": "SharedDevKey",
+      "serviceKeyParam": {
+        "permissions": [
+          "development"
+        ]
+      },
+      "tag": "mta-resource-name:WithHana-db"
+    }
+  ],
+  "time": "2026-07-07T05:02:55.489Z"
+}

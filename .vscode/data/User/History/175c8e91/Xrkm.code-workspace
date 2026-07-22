@@ -1,0 +1,26 @@
+{"folders":[
+        {
+            "path": "CAPDemo"
+        },
+        {
+            "name": "CAPDemEx2",
+            "path": "CAPDemEx2"
+        },
+        {
+            "name": "SelectStatements",
+            "path": "SelectStatements"
+        },
+        {
+            "name": "ODataProjEx_Including",
+            "path": "ODataProjEx_Including"
+        },
+        {
+            "name": "HanaDemoProj",
+            "path": "HanaDemoProj"
+        }
+    ],
+    "settings": {
+        "SAP HANA Project Explorer.bind.confirm automatic undeployment": false,
+        "SAP HANA Project Explorer.bind.confirm existing service": false
+    }
+}

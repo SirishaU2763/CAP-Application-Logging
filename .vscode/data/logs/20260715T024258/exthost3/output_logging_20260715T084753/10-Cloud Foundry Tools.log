@@ -1,0 +1,14 @@
+{
+  "exception": "The token expired, was revoked, or the token ID is incorrect. Please log back in to re-authenticate.\n",
+  "label": "Cloud Foundry Tools.loginTargetView",
+  "level": "error",
+  "message": "getTarget failed",
+  "time": "2026-07-15T10:55:18.684Z"
+}
+{
+  "label": "Cloud Foundry Tools.cfViewCommands",
+  "level": "error",
+  "message": "execSetTarget:: run 'set-target -f' with lable Default (no targets) failed",
+  "output": "Target Default (no targets) does not exist.\n",
+  "time": "2026-07-15T10:56:02.122Z"
+}

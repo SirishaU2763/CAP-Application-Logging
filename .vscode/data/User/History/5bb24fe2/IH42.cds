@@ -1,0 +1,1 @@
+using { Northwind as external } from './external/Northwind';

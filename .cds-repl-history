@@ -1,0 +1,2 @@
+cds env requires.db
+await cds.connect.to('db')

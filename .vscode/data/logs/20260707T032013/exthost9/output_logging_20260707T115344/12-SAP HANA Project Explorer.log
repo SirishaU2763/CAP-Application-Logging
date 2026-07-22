@@ -1,0 +1,132 @@
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T11:54:10.956Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T11:54:11.344Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T11:54:34.299Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T11:56:05.515Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T11:56:10.230Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:06:17.581Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse structured log entry '': Unexpected end of JSON input",
+  "time": "2026-07-07T12:06:26.042Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:08:28.645Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/HanaDemoProj/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-07T12:08:29.607Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:08:42.598Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse structured log entry '': Unexpected end of JSON input",
+  "time": "2026-07-07T12:08:49.693Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:09:30.310Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse structured log entry '': Unexpected end of JSON input",
+  "time": "2026-07-07T12:09:36.987Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:14:41.520Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:23:58.629Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:24:47.996Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:24:49.644Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:24:55.413Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:25:02.771Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:25:05.059Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:25:12.552Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-07T12:25:14.683Z"
+}

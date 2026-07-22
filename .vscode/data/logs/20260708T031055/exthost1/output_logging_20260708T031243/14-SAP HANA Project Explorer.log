@@ -1,0 +1,96 @@
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T03:14:24.505Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T03:14:39.978Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T03:14:42.918Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not retrieve target container for module at path /home/user/projects/HanaDemoProj/db",
+  "time": "2026-07-08T03:20:57.865Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T03:21:01.278Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/HanaDemoProj/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-08T03:21:01.907Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T03:36:17.375Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T03:36:17.518Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T03:36:22.801Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T03:36:24.731Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/gen/db/src/.hdiconfig'",
+  "time": "2026-07-08T04:28:58.043Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not retrieve target container for module at path /home/user/projects/HanaDemoProj/gen/db",
+  "time": "2026-07-08T04:29:06.015Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse structured log entry '': Unexpected end of JSON input",
+  "time": "2026-07-08T04:29:06.016Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T04:42:18.076Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T06:05:41.284Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T07:06:25.241Z"
+}

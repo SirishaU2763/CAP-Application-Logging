@@ -1,0 +1,14 @@
+{
+    "folders": [
+        {
+            "path": "CAPDemoXSUAA"
+        },
+        {
+            "name": "XSUAADemo",
+            "path": "XSUAADemo"
+        }
+    ],
+    "settings": {
+        "SAP HANA Project Explorer.bind.confirm automatic undeployment": false
+    }
+}

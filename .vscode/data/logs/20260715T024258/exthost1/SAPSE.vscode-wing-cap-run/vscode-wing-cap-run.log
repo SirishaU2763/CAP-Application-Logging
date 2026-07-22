@@ -1,0 +1,24 @@
+{
+  "label": "vscode-wing-cap-run",
+  "level": "warn",
+  "message": "Activating the 'vscode-wing-cap-run' extension...",
+  "time": "2026-07-15T02:43:26.773Z"
+}
+{
+  "label": "vscode-wing-cap-run",
+  "level": "warn",
+  "message": "The \"vscode-wing-cap-run\" extension is now active.",
+  "time": "2026-07-15T02:43:26.775Z"
+}
+{
+  "label": "vscode-wing-cap-run",
+  "level": "error",
+  "message": "Could not find the 'undefined' environment file.",
+  "time": "2026-07-15T04:57:33.789Z"
+}
+{
+  "label": "vscode-wing-cap-run",
+  "level": "error",
+  "message": "Could not find the 'undefined' environment file.",
+  "time": "2026-07-15T04:57:33.790Z"
+}

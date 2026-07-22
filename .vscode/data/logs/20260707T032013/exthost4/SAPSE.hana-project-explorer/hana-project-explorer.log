@@ -1,0 +1,12 @@
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemo/db/src/.hdiconfig'",
+  "time": "2026-07-07T09:34:53.075Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not retrieve target container for module at path /home/user/projects/HanaDemo/db",
+  "time": "2026-07-07T09:38:42.794Z"
+}

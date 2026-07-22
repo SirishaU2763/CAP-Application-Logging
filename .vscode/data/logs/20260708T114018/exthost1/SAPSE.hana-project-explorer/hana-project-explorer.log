@@ -1,0 +1,36 @@
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/HanaDemoDB/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-08T11:43:32.216Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoDB/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoDB/db/src/.hdiconfig'",
+  "time": "2026-07-08T11:43:40.659Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoProj/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoProj/db/src/.hdiconfig'",
+  "time": "2026-07-08T11:43:40.661Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/HanaDemoDB/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/HanaDemoDB/gen/db/src/.hdiconfig'",
+  "time": "2026-07-08T11:45:55.516Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not retrieve target container for module at path /home/user/projects/HanaDemoDB/gen/db",
+  "time": "2026-07-08T11:46:03.858Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse structured log entry '': Unexpected end of JSON input",
+  "time": "2026-07-08T11:46:03.859Z"
+}

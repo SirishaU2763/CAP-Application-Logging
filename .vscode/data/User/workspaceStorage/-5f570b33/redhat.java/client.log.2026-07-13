@@ -1,0 +1,5 @@
+{
+  message: "Use the JDK from 'java.jdt.ls.java.home' setting as the initial default project JDK.",
+  level: 'info',
+  timestamp: '2026-07-13 03:39:09.060'
+}

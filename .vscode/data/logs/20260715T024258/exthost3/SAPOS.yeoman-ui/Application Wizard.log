@@ -1,0 +1,25 @@
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "An error occurred reading CAP service metadata: CatalogService. For more information, view the logs..",
+  "time": "2026-07-15T08:49:14.123Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "{}",
+  "time": "2026-07-15T08:49:14.124Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "An error has occurred, please restart the generator. : Request timed out",
+  "time": "2026-07-15T09:48:52.557Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel",
+  "level": "error",
+  "message": "@sap/fiori:app generator failed - env.on(error) An error has occurred, please restart the generator. : Request timed out",
+  "stack": "Error: env.on(error) An error has occurred, please restart the generator. : Request timed out\n    at e._exitOnError (/extbin/globals/bun/global/install/node_modules/@sap/generator-fiori/generators/fiori-app-sub-generator/index.js:3:8118)\n    at e.prompting (/extbin/globals/bun/global/install/node_modules/@sap/generator-fiori/generators/fiori-app-sub-generator/index.js:3:5083)",
+  "time": "2026-07-15T09:48:52.563Z"
+}

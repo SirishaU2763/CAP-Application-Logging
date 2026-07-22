@@ -1,0 +1,84 @@
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-15T02:43:45.349Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T02:43:45.351Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T03:43:42.052Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T03:43:50.741Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T03:43:52.755Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T03:43:53.206Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T03:44:00.906Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T03:48:30.541Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T03:53:00.171Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T04:30:00.590Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T04:30:02.132Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T04:30:04.208Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-15T04:30:04.370Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-15T04:30:05.722Z"
+}

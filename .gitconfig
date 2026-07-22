@@ -1,0 +1,7 @@
+[credential]
+	helper = /home/user/.bas-git/bas-git-helper-init.sh
+[user]
+	email = uppalasirisha2763@gmail.com
+	name = Sirisha Uppala
+[init]
+	defaultBranch = main

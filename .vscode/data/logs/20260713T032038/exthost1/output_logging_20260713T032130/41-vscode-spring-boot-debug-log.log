@@ -1,0 +1,5 @@
+Activating 'vscode-spring-boot' extension
+Trying to use "spring-boot.ls.java.home" value: /home/user/.asdf-inst/installs/java/sapmachine-25.0.2
+Found java executable: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2/bin/java
+isJavaEightOrHigher => true
+Redirecting server logs to /dev/null

@@ -1,0 +1,894 @@
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "The \"/home/user/projects/CAPDemoXSUAA/gen/db\" folder does not exist; cannot create deploy task",
+  "time": "2026-07-14T07:09:33.384Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:14:23.211Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:14:34.157Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:14:44.091Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:14:46.008Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:14:49.185Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:14:53.270Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:14:56.214Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:06.908Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:14.887Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:17.788Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:20.236Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:20.348Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:27.023Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:27.266Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:38.988Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:39.187Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:15:41.202Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T07:16:39.827Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:16:59.883Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:16:59.884Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:06.872Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:06.874Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:09.702Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:15.979Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:15.979Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:19.995Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:19.996Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:22.556Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:26.214Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:26.219Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:30.276Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:30.277Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:32.995Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:38.794Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:38.795Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:40.711Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:40.713Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:17:43.654Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:24:14.078Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T07:25:02.192Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T07:25:02.192Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T07:25:03.316Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T07:25:03.317Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "The token expired, was revoked, or the token ID is incorrect. Please log back in to re-authenticate.\n",
+  "time": "2026-07-14T07:25:28.122Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/gen/db/src/.hdiconfig'",
+  "time": "2026-07-14T07:29:15.538Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not retrieve target container for module at path /home/user/projects/CAPDemoXSUAA/gen/db",
+  "time": "2026-07-14T07:29:24.630Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse structured log entry '': Unexpected end of JSON input",
+  "time": "2026-07-14T07:29:24.631Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/gen/db/src/.hdiconfig'",
+  "time": "2026-07-14T08:33:07.582Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not retrieve target container for module at path /home/user/projects/CAPDemoXSUAA/gen/db",
+  "time": "2026-07-14T08:33:13.748Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse structured log entry '': Unexpected end of JSON input",
+  "time": "2026-07-14T08:33:13.748Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:01.951Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/gen/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:01.951Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/XSUAADemo/gen/db'",
+  "time": "2026-07-14T09:42:01.952Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:25.944Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:27.857Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:29.459Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:31.002Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:32.513Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:32.514Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:34.037Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:35.340Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:42:36.880Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:07.388Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:10.232Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:14.161Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:14.463Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:18.157Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:19.138Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:27.062Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:29.172Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:36.530Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:36.823Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:42.252Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:42.644Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:43:50.545Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:45:55.602Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T09:46:13.876Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:02:11.963Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:02:16.384Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:10.510Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:10.511Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:03:11.887Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:13.304Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:17.490Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:20.682Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:20.864Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:23.495Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:24.796Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:28.162Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:29.541Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:03:59.282Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:04:01.205Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:04:03.961Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:04:05.131Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:04:05.133Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:04:16.440Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:04:16.440Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:04:18.998Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:04:56.766Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:06.121Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:06.121Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:06.373Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:06.373Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:10.303Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:10.303Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:10.536Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:10.537Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:15.457Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:15.457Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:16.791Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Error while reading package.json, using defaults",
+  "time": "2026-07-14T10:05:16.791Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:05:46.011Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:05:46.012Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:05:47.404Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:05:49.435Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:05:49.436Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:05:49.804Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:06:56.444Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:06:56.444Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:06:57.819Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:06:59.835Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:06:59.835Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:07:00.209Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:09:28.430Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:09:28.431Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:09:29.790Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:09:31.860Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:09:31.860Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:09:32.144Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/gen/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:11:31.451Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not retrieve target container for module at path /home/user/projects/XSUAADemo/gen/db",
+  "time": "2026-07-14T10:11:39.650Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse structured log entry '': Unexpected end of JSON input",
+  "time": "2026-07-14T10:11:39.651Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:14:59.128Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:15:02.272Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:15:02.273Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:18:37.913Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:18:37.914Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:18:38.619Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:18:40.234Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:18:41.353Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:18:41.353Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:47:34.269Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:48:33.765Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:48:33.766Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:48:34.330Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemoXSUAA/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-14T10:48:35.934Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/CAPDemoXSUAA/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:48:37.173Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/XSUAADemo/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/XSUAADemo/db/src/.hdiconfig'",
+  "time": "2026-07-14T10:48:37.174Z"
+}

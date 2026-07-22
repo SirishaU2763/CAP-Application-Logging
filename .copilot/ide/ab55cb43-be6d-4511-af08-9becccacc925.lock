@@ -1,0 +1,12 @@
+{
+  "socketPath": "/tmp/mcp-0LjGWf/mcp.sock",
+  "scheme": "unix",
+  "headers": {
+    "Authorization": "Nonce f49be163-fa75-4092-a557-0909ac91f1df"
+  },
+  "pid": 2012,
+  "ideName": "SAP Business Application Studio",
+  "timestamp": 1784476936129,
+  "workspaceFolders": [],
+  "isTrusted": true
+}

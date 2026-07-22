@@ -1,0 +1,17 @@
+GET http://localhost:4004/odata/v4/catalog/Users
+
+###
+GET http://localhost:4004/odata/v4/catalog/Users
+
+###
+POST http://localhost:41765/odata/v4/catalog/Users
+Content-Type: application/json
+
+{
+  "id": "500",
+    "name": "John Doe"
+}
+
+
+###
+PUT 

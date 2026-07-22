@@ -1,0 +1,43 @@
+{
+  "AccessToken": "bearer eyJqa3UiOiJodHRwczovL3VhYS5jZi51czEwLTAwMS5oYW5hLm9uZGVtYW5kLmNvbS90b2tlbl9rZXlzIiwia2lkIjoia2V5LTEiLCJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiIyYmExNjM4MS04NTFlLTQwYmYtOWJmNy1mMWYyZWUyZTEwMmQiLCJ1c2VyX25hbWUiOiJ1cHBhbGFzaXJpc2hhMjc2M0BnbWFpbC5jb20iLCJvcmlnaW4iOiJzYXAuaWRzIiwiaXNzIjoiaHR0cHM6Ly91YWEuY2YudXMxMC0wMDEuaGFuYS5vbmRlbWFuZC5jb20vb2F1dGgvdG9rZW4iLCJyZXZvY2FibGUiOnRydWUsImNsaWVudF9pZCI6ImNmIiwiYXVkIjpbImNsb3VkX2NvbnRyb2xsZXIiLCJwYXNzd29yZCIsIm9wZW5pZCIsInVhYSIsImNmIl0sInppZCI6InVhYSIsImdyYW50X3R5cGUiOiJwYXNzd29yZCIsInVzZXJfaWQiOiIyYmExNjM4MS04NTFlLTQwYmYtOWJmNy1mMWYyZWUyZTEwMmQiLCJhenAiOiJjZiIsInNjb3BlIjpbImNsb3VkX2NvbnRyb2xsZXIucmVhZCIsInBhc3N3b3JkLndyaXRlIiwiY2xvdWRfY29udHJvbGxlci53cml0ZSIsIm9wZW5pZCIsInVhYS51c2VyIl0sImF1dGhfdGltZSI6MTc4NDExMjk1MCwiZXhwIjoxNzg0MTE1MjkzLCJpYXQiOjE3ODQxMTQwOTMsImp0aSI6Ijk1NjAyMWU0ODU1NjRhZTNhYzVhNzYwYjQxMDcxNmFlIiwiZW1haWwiOiJ1cHBhbGFzaXJpc2hhMjc2M0BnbWFpbC5jb20iLCJyZXZfc2lnIjoiZjA0YjdkMjgiLCJjbGllbnRfYXV0aF9tZXRob2QiOiJub25lIiwiY2lkIjoiY2YifQ.Ew2JuINpmWfzUUDrhnz5ow0bGpew27pYagbFZwaYNR0oa4H504EZsg85RygSw24ewNiekDl3PcKLvzRB0YD49m0bY0skbbxCWw5oc9yf41D5NU-xXIZZhncRlYgl5HtU80vx0gYRZBAp9UjKarhhoFS7ThzAOAWLZkYzcMtdVJHyzjYY-2yDVp77G3IDqtJnygwJO6VRJDH4Lg5tjI0ceARHxH3Op8OOipeijl67S5xp_VOVULiJadfThAk-w7Tq2DeEj5FQZy_qLYNzsSjisAiNB7RA_LdYlJ0tuJT4KRGxoNSdloPfTHYNEWzxWlBzrW_LKxX82lLg5sxrHX2HRg",
+  "APIVersion": "3.222.0",
+  "AsyncTimeout": 0,
+  "AuthorizationEndpoint": "https://login.cf.us10-001.hana.ondemand.com",
+  "CFOnK8s": {
+    "Enabled": false,
+    "AuthInfo": ""
+  },
+  "ColorEnabled": "",
+  "ConfigVersion": 4,
+  "DopplerEndPoint": "wss://doppler.cf.us10-001.hana.ondemand.com:443",
+  "Locale": "",
+  "LogCacheEndPoint": "https://log-cache.cf.us10-001.hana.ondemand.com",
+  "MinCLIVersion": "",
+  "MinRecommendedCLIVersion": "",
+  "NetworkPolicyV1Endpoint": "https://api.cf.us10-001.hana.ondemand.com/networking/v1/external",
+  "OrganizationFields": {
+    "GUID": "8bcc48dc-4a6b-4b9f-a57d-2145353b646e",
+    "Name": "7491042etrial"
+  },
+  "PluginRepos": [
+    {
+      "Name": "CF-Community",
+      "URL": "https://plugins.cloudfoundry.org"
+    }
+  ],
+  "RefreshToken": "4526c42dd9df41db90f47a9342be7ed2-r",
+  "RoutingAPIEndpoint": "",
+  "SpaceFields": {
+    "GUID": "482697fb-5b38-4d91-adb6-538e8434a79b",
+    "Name": "dev",
+    "AllowSSH": false
+  },
+  "SSHOAuthClient": "ssh-proxy",
+  "SSLDisabled": false,
+  "Target": "https://api.cf.us10-001.hana.ondemand.com",
+  "Trace": "",
+  "UaaEndpoint": "https://uaa.cf.us10-001.hana.ondemand.com",
+  "UAAGrantType": "",
+  "UAAOAuthClient": "cf",
+  "UAAOAuthClientSecret": ""
+}

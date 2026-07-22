@@ -1,0 +1,8 @@
+using demo as my from '../db/schema';
+
+service CatalogService{
+
+  entity users as projection on my.users;
+  entity
+
+}

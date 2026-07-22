@@ -1,0 +1,2 @@
+INDEX VERSION 1.134+/home/user/.vscode/data/User/workspaceStorage/-3d3716b4/redhat.java/jdt_ws/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index

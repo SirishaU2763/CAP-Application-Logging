@@ -1,0 +1,82 @@
+{
+  message: "Use the JDK from 'java.jdt.ls.java.home' setting as the initial default project JDK.",
+  level: 'info',
+  timestamp: '2026-07-13 03:48:35.794'
+}
+{
+  message: 'Starting Java server with: /home/user/.asdf-inst/installs/java/sapmachine-25.0.2/bin/java -Djdk.xml.maxGeneralEntitySizeLimit=0 -Djdk.xml.totalEntitySizeLimit=0 --add-modules=ALL-SYSTEM --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.nio.fs=ALL-UNNAMED -Declipse.application=org.eclipse.jdt.ls.core.id1 -Dosgi.bundles.defaultStartLevel=4 -Declipse.product=org.eclipse.jdt.ls.core.product -Djava.import.generatesMetadataFilesAtProjectRoot=false -DDetectVMInstallationsJob.disabled=true -Dfile.encoding=utf8 -Xlog:disable -DwatchParentProcess=false -noverify -XX:MaxDirectMemorySize=10M -XX:MaxMetaspaceSize=98632K -Xss1M -Xmx500736K -XX:+UseG1GC -XX:+UseStringDeduplication -XX:-HeapDumpOnOutOfMemoryError -Dlog.level=ERROR -javaagent:/extbin/local/openvscode-server/extensions/redhat.java-1.53.0/lombok/lombok-1.18.39-4050.jar -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/home/user/.vscode/data/User/workspaceStorage/-3d3716b4/redhat.java -Daether.dependencyCollector.impl=bf -jar /extbin/local/openvscode-server/extensions/redhat.java-1.53.0/server/plugins/org.eclipse.equinox.launcher_1.7.100.v20251111-0406.jar -configuration /home/user/.vscode/data/User/globalStorage/redhat.java/1.53.0/config_linux -data /home/user/.vscode/data/User/workspaceStorage/-3d3716b4/redhat.java/jdt_ws',
+  level: 'info',
+  timestamp: '2026-07-13 03:48:40.287'
+}
+{
+  message: 'OpenJDK 64-Bit Server VM warning: Options -Xverify:none and -noverify were deprecated in JDK 13 and will likely be removed in a future release.\n',
+  level: 'info',
+  timestamp: '2026-07-13 03:48:40.311'
+}
+{
+  message: 'WARNING: Using incubator modules: jdk.incubator.vector\n',
+  level: 'info',
+  timestamp: '2026-07-13 03:48:40.347'
+}
+{
+  message: 'Jul 13, 2026 3:48:41 AM org.apache.aries.spifly.BaseActivator log\n' +
+    'INFO: Registered provider ch.qos.logback.classic.spi.LogbackServiceProvider of service org.slf4j.spi.SLF4JServiceProvider in bundle ch.qos.logback.classic\n',
+  level: 'info',
+  timestamp: '2026-07-13 03:48:41.032'
+}
+{
+  message: 'WARNING: A terminally deprecated method in sun.misc.Unsafe has been called\n' +
+    'WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/home/user/.vscode/data/User/globalStorage/redhat.java/1.53.0/config_linux/org.eclipse.osgi/68/0/.cp/jars/guice-5.1.0-classes.jar)\n' +
+    'WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner\n' +
+    'WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release\n',
+  level: 'info',
+  timestamp: '2026-07-13 03:48:43.957'
+}
+{
+  message: '[Error - 3:49:37 AM] Jul 13, 2026, 3:49:37 AM Problem refreshing workspace\n' +
+    'org.eclipse.core.runtime.CoreException: Exception updating digest for /home/user/projects/CAPDemoJava/pom.xml\n' +
+    '\tat org.eclipse.jdt.ls.core.internal.managers.DigestStore.updateDigest(DigestStore.java:78)\n' +
+    '\tat org.eclipse.jdt.ls.core.internal.managers.StandardProjectsManager.fileChanged(StandardProjectsManager.java:261)\n' +
+    '\tat org.eclipse.jdt.ls.core.internal.handlers.WorkspaceEventsHandler.handleFileEvent(WorkspaceEventsHandler.java:150)\n' +
+    '\tat org.eclipse.jdt.ls.core.internal.handlers.WorkspaceEventsHandler.lambda$0(WorkspaceEventsHandler.java:65)\n' +
+    '\tat java.base/java.lang.Thread.run(Thread.java:1474)\n' +
+    'Caused by: java.nio.file.NoSuchFileException: /home/user/projects/CAPDemoJava/pom.xml\n' +
+    '\tat java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)\n' +
+    '\tat java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)\n' +
+    '\tat java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)\n' +
+    '\tat java.base/sun.nio.fs.UnixFileSystemProvider.newFileChannel(UnixFileSystemProvider.java:213)\n' +
+    '\tat java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:244)\n' +
+    '\tat java.base/java.nio.file.Files.newByteChannel(Files.java:357)\n' +
+    '\tat java.base/java.nio.file.Files.newByteChannel(Files.java:399)\n' +
+    '\tat java.base/java.nio.file.Files.readAllBytes(Files.java:2973)\n' +
+    '\tat org.eclipse.jdt.ls.core.internal.managers.DigestStore.computeDigest(DigestStore.java:102)\n' +
+    '\tat org.eclipse.jdt.ls.core.internal.managers.DigestStore.updateDigest(DigestStore.java:67)\n' +
+    '\t... 4 more\n',
+  level: 'info',
+  timestamp: '2026-07-13 03:49:37.442'
+}
+{
+  message: "[Error - 3:49:37 AM] Jul 13, 2026, 3:49:37 AM org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request workspace/executeClientCommand failed with message: command 'sts4.classpath.KDDYDXnl' not found\n" +
+    "java.util.concurrent.CompletionException: org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request workspace/executeClientCommand failed with message: command 'sts4.classpath.KDDYDXnl' not found\n" +
+    '\tat java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)\n' +
+    '\tat java.base/java.util.concurrent.CompletableFuture.reportJoin(CompletableFuture.java:457)\n' +
+    '\tat java.base/java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2139)\n' +
+    '\tat org.eclipse.jdt.ls.core.internal.JavaClientConnection.executeClientCommand(JavaClientConnection.java:89)\n' +
+    '\tat org.springframework.tooling.jdt.ls.extension.ClasspathListenerHandler$1.executeClientCommand(ClasspathListenerHandler.java:34)\n' +
+    '\tat org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.bufferMessage(SendClasspathNotificationsJob.java:164)\n' +
+    '\tat org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.run(SendClasspathNotificationsJob.java:146)\n' +
+    '\tat org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)\n' +
+    "Caused by: org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request workspace/executeClientCommand failed with message: command 'sts4.classpath.KDDYDXnl' not found\n" +
+    '\tat org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:220)\n' +
+    '\tat org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:204)\n' +
+    '\tat org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)\n' +
+    '\tat org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)\n' +
+    '\tat org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)\n' +
+    '\tat java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)\n' +
+    '\tat java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)\n' +
+    '\tat java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)\n' +
+    '\tat java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)\n' +
+    '\tat java.base/java.lang.Thread.run(Thread.java:1474)\n',
+  level: 'info',
+  timestamp: '2026-07-13 03:49:37.957'
+}

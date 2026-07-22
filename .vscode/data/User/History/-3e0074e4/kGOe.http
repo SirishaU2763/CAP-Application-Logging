@@ -1,0 +1,26 @@
+GET http://localhost:4004/odata/v4/catalog/$metadata
+
+
+###
+GET http://localhost:4004/odata/v4/catalog/Books
+
+
+###
+POST http://localhost:4004/odata/v4/catalog/Books
+Content-Type: application/json
+
+{
+  "ID": 6,
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald"
+}
+
+
+###
+PATCH http://localhost:4004/odata/v4/catalog/Books(6
+Content-Type: application/json
+
+{
+  "ID": 6,
+  "title": "The Great Gatsby (Updated)"
+}

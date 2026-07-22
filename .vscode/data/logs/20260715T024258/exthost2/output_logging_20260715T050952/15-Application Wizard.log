@@ -1,0 +1,36 @@
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "An error occurred reading CAP service metadata: CatalogService. For more information, view the logs..",
+  "time": "2026-07-15T08:40:11.371Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "{}",
+  "time": "2026-07-15T08:40:11.372Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "An error occurred reading CAP service metadata: CatalogService. For more information, view the logs..",
+  "time": "2026-07-15T08:43:06.836Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "{}",
+  "time": "2026-07-15T08:43:06.837Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "An error occurred reading CAP service metadata: CatalogService. For more information, view the logs..",
+  "time": "2026-07-15T08:46:38.372Z"
+}
+{
+  "label": "Application Wizard.AbstractWebviewPanel.@sap/fiori:app.@sap/generator-fiori",
+  "level": "error",
+  "message": "{}",
+  "time": "2026-07-15T08:46:38.372Z"
+}

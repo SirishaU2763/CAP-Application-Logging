@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 2
+    },
+    "auditLog": "/home/user/.vscode/data/User/workspaceStorage/175c8e91/redhat.java/.c9c9a84812c45cb768c5c2dc6a16533734114084-audit.json",
+    "files": [
+        {
+            "date": 1783415173864,
+            "name": "/home/user/.vscode/data/User/workspaceStorage/175c8e91/redhat.java/client.log.2026-07-07",
+            "hash": "4b0a9969070408ad473bfbbef8992163024ae9103afd40f9b76984b151044989"
+        }
+    ],
+    "hashType": "sha256"
+}

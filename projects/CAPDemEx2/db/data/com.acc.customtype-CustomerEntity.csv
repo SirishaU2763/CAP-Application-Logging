@@ -1,0 +1,4 @@
+id;name;contact_homepage;contact_email;contact_address_city;contact_address_street;contact_address_streetNumber;company
+1000;Cust1;www.cust1.com;cust1@test.com;city1;street1;1000;Accenture
+1001;siri;www.siri.com;siri@test.com;hyd;alwal;188;Accenture
+1002;mahi;www.mahi.com;mahi@test.com;hyd;uppal;80;TCS

@@ -1,0 +1,47 @@
+{
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.CustomerViewer",
+      "description": "CustomerViewer"
+    },
+    {
+      "name": "$XSAPPNAME.CustomerManager",
+      "description": "CustomerManager"
+    }
+  ],
+  "attributes": [
+    {
+      "name": "CustomerAttribute",
+      "description": "CustomerAttribute",
+      "valueType": "s",
+      "valueRequired": false
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "CustomerViewer",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.CustomerViewer"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "CustomerManager",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.CustomerManager"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "userattributes",
+      "description": "generated",
+      "default-role-name": "Attributes of a User",
+      "scope-references": [],
+      "attribute-references": [
+        "CustomerAttribute"
+      ]
+    }
+  ]
+}

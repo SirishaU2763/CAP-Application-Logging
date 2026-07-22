@@ -1,0 +1,6 @@
+{
+  "label": "Run Configurations.Utils",
+  "level": "error",
+  "message": "Could not activate consumer extension 'SAPSE.vscode-wing-cap-run', error is: 'Activating extension 'SAPSE.vscode-wing-cap-run' failed: Canceled.'",
+  "time": "2026-07-13T03:42:32.303Z"
+}

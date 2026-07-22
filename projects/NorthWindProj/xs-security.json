@@ -1,0 +1,31 @@
+{
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.ProductViewer",
+      "description": "ProductViewer"
+    },
+    {
+      "name": "$XSAPPNAME.ProductAdmin",
+      "description": "ProductAdmin"
+    }
+  ],
+  "attributes": [],
+  "role-templates": [
+    {
+      "name": "ProductViewer",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.ProductViewer"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "ProductAdmin",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.ProductAdmin"
+      ],
+      "attribute-references": []
+    }
+  ]
+}

@@ -1,0 +1,799 @@
+!SESSION 2026-07-02 05:00:31.541 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=25.0.2
+java.vendor=SAP SE
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/tmp/lsp-eca333d2fe6aab976b8bcf5cb0c54786.sock
+Command-line arguments:  -data /home/user/.vscode/data/User/workspaceStorage/175c8e91/redhat.java/jdt_ws --pipe=/tmp/lsp-eca333d2fe6aab976b8bcf5cb0c54786.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:33.374
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:33.443
+!MESSAGE Started org.eclipse.buildship.core 53ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:33.443
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:33.694
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:33.799
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:33.803
+!MESSAGE Initializing JDT Language Server (Standard)
+	- Version: 1.57.0-SNAPSHOT (OSGi 1.57.0.202602250925)
+	- Git Commit: 3a4b733 - Changelog for 1.57.0
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.425
+!MESSAGE ProjectRegistryRefreshJob finished 981ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.504
+!MESSAGE Setting runtime JavaSE-25-/home/user/.asdf-inst/installs/java/sapmachine-25.0.2 as default global VM
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.507
+!MESSAGE Default VM Install changed from  1782968434485-/local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2 to 1782968434497-/home/user/.asdf-inst/installs/java/sapmachine-25.0.2
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.516
+!MESSAGE Setting /home/user/.asdf-inst/installs/java/sapmachine-25.0.2 as 'JavaSE-25' environment (id:1782968434497)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.518
+!MESSAGE JVM Runtimes changed, saving new configuration
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.534
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-debug-0.58.5/server/com.microsoft.java.debug.plugin-0.53.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.537
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/com.microsoft.java.test.plugin-0.43.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.541
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-api_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.547
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-api_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.552
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-engine_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.555
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.558
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-migrationsupport_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.563
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-params_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.569
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-params_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.573
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-commons_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.577
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-commons_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.581
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-engine_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.584
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.586
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-launcher_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.589
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-launcher_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.592
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-runner_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.595
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-api_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.598
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-api_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.600
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-commons_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.602
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-engine_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.604
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.607
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-vintage-engine_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.608
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.apiguardian.api_1.1.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.609
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.eclipse.jdt.junit4.runtime_1.4.0.v20251113-1434.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.611
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.eclipse.jdt.junit5.runtime_1.2.0.v20251113-1434.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.614
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.eclipse.jdt.junit6.runtime_1.0.0.v20251112-1701.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.626
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.jacoco.core_0.8.14.202510111229.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.629
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.opentest4j_1.3.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.632
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-maven-0.45.1/jdtls.ext/com.microsoft.java.maven.plugin/target/com.microsoft.java.maven.plugin-0.39.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.634
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscode-java-dependency-0.27.0/server/com.microsoft.jdtls.ext.core-0.24.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.641
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/io.projectreactor.reactor-core.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.644
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/org.reactivestreams.reactive-streams.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.646
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/jdt-ls-commons.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.648
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/jdt-ls-extension.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.650
+!MESSAGE Installed reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/sts-gradle-tooling.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.661
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-api_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.667
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-commons_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.700
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-debug-0.58.5/server/com.microsoft.java.debug.plugin-0.53.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.705
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-launcher_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.707
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.apiguardian.api_1.1.2.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.730
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/jdt-ls-extension.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.731
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/jdt-ls-commons.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.733
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-api_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.741
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscode-java-dependency-0.27.0/server/com.microsoft.jdtls.ext.core-0.24.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.746
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.eclipse.jdt.junit6.runtime_1.0.0.v20251112-1701.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.746
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-engine_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.749
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-runner_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.751
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-engine_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.753
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.eclipse.jdt.junit4.runtime_1.4.0.v20251113-1434.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.753
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-params_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.758
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.eclipse.jdt.junit5.runtime_1.2.0.v20251113-1434.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.758
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-migrationsupport_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.758
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-commons_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.759
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.759
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/io.projectreactor.reactor-core.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.759
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-commons_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.760
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-api_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.760
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-vintage-engine_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.760
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/jars/org.reactivestreams.reactive-streams.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.761
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.opentest4j_1.3.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.761
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-params_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.761
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-api_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.842
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/com.microsoft.java.test.plugin-0.43.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.843
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-jupiter-engine_5.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.843
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.843
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-suite-engine_6.0.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.843
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/junit-platform-launcher_1.14.1.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.844
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-java-test-0.44.0/server/org.jacoco.core_0.8.14.202510111229.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.897
+!MESSAGE Started reference:file:/extbin/local/openvscode-server/extensions/vscjava.vscode-maven-0.45.1/jdtls.ext/com.microsoft.java.maven.plugin/target/com.microsoft.java.maven.plugin-0.39.0.jar
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.900
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.900
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.900
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.900
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.901
+!MESSAGE Static Commands: [sts.java.addClasspathListener, sts.java.removeClasspathListener]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.901
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.901
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.901
+!MESSAGE Non-Static Commands: [sts.java.javadoc]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.901
+!MESSAGE Static Commands: [sts.java.type]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.901
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.901
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Non-Static Commands: [sts.java.javadocHoverLink]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Non-Static Commands: [sts.java.location]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Static Commands: [sts.java.search.packages, sts.java.search.types]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Static Commands: [sts.java.hierarchy.supertypes, sts.java.hierarchy.subtypes]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Non-Static Commands: [sts.java.code.completions]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.902
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.903
+!MESSAGE Non-Static Commands: [sts.project.gav]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.903
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.903
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.903
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.903
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.903
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.903
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.921
+!MESSAGE RepositoryRegistryUpdateJob finished 3ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.923
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:34.951
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:35.036
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:35.040
+!MESSAGE Importing Maven project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:43.139
+!MESSAGE Workspace initialized in 8222ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:43.163
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:43.301
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:43.302
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 05:00:43.303
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 05:00:55.497
+!MESSAGE ClasspathListenerHandler executeCommand sts.java.addClasspathListener, [sts4.classpath.dSVsLntB]
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 05:00:55.497
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.dSVsLntB
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 05:00:55.501
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.dSVsLntB => OK
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:33:41.317
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:33:41.345
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:33:41.862
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:33:41.870
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:
+!SESSION 2026-07-02 06:34:27.827 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=25.0.2
+java.vendor=SAP SE
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/tmp/lsp-21058b3f7424b7c230c18fe0b0173cdd.sock
+Command-line arguments:  -data /home/user/.vscode/data/User/workspaceStorage/175c8e91/redhat.java/jdt_ws --pipe=/tmp/lsp-21058b3f7424b7c230c18fe0b0173cdd.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:29.889
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:29.972
+!MESSAGE Started org.eclipse.buildship.core 65ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:29.973
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:29.976
+!MESSAGE ProjectRegistryRefreshJob finished 2ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:30.134
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:30.145
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:30.147
+!MESSAGE Initializing JDT Language Server (Standard)
+	- Version: 1.57.0-SNAPSHOT (OSGi 1.57.0.202602250925)
+	- Git Commit: 3a4b733 - Changelog for 1.57.0
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.419
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.420
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.420
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.421
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.421
+!MESSAGE Static Commands: [sts.java.addClasspathListener, sts.java.removeClasspathListener]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.421
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.421
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.421
+!MESSAGE Non-Static Commands: [sts.java.javadoc]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.421
+!MESSAGE Static Commands: [sts.java.type]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.422
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.422
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.422
+!MESSAGE Non-Static Commands: [sts.java.javadocHoverLink]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.422
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.422
+!MESSAGE Non-Static Commands: [sts.java.location]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.422
+!MESSAGE Static Commands: [sts.java.search.packages, sts.java.search.types]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.422
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.422
+!MESSAGE Static Commands: [sts.java.hierarchy.supertypes, sts.java.hierarchy.subtypes]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.423
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.423
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.423
+!MESSAGE Non-Static Commands: [sts.java.code.completions]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.423
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.423
+!MESSAGE Non-Static Commands: [sts.project.gav]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.423
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.423
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.424
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.424
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.424
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.424
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.509
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.537
+!MESSAGE RepositoryRegistryUpdateJob finished 83ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.548
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.609
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.610
+!MESSAGE Importing Maven project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.629
+!MESSAGE Workspace initialized in 175ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.639
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.694
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.695
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:34:31.696
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 06:34:38.577
+!MESSAGE ClasspathListenerHandler executeCommand sts.java.addClasspathListener, [sts4.classpath.XJczhoCt]
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 06:34:38.578
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.XJczhoCt
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 06:34:38.586
+!MESSAGE ClasspathListenerHandler addClasspathListener sts4.classpath.XJczhoCt => OK
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:35:28.810
+!MESSAGE Updated workspace folders in 49 ms: Added 0 folder(s), removed1 folders.
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:35:28.810
+!MESSAGE Projects:
+Java Runtimes:
+  default: /home/user/.asdf-inst/installs/java/sapmachine-25.0.2  CDC 1.0, Foundation 1.0: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Minimum environment to run the OSGi framework 1.0: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  CDC 1.1, Foundation 1.1: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Runtime Environment 1.1: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Minimum environment to run the OSGi framework 1.1: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java 2 Platform, Standard Edition 1.2: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Minimum environment to run the OSGi framework 1.2: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java 2 Platform, Standard Edition 1.3: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java 2 Platform, Standard Edition 1.4: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java 2 Platform, Standard Edition 5.0: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 6.0: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 7.0: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 8.0: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 9: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 10: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 11: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 12: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 13: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 14: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 15: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 16: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 17: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 18: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 19: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 20: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 21: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 22: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 23: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 24: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 25: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2
+  Java Platform, Standard Edition 26: -
+
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 06:35:28.841
+!MESSAGE ClasspathListenerHandler executeCommand sts.java.removeClasspathListener, [sts4.classpath.XJczhoCt]
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 06:35:28.841
+!MESSAGE ClasspathListenerHandler removeClasspathListener sts4.classpath.XJczhoCt
+
+!ENTRY org.eclipse.m2e.core 2 0 2026-07-02 06:35:28.861
+!MESSAGE Join was called on job "Updating Maven Dependencies" while JobManager is suspended, this will not work as expected!
+!STACK 0
+java.lang.IllegalStateException
+	at org.eclipse.core.internal.jobs.JobManager.join(JobManager.java:1014)
+	at org.eclipse.core.internal.jobs.InternalJob.join(InternalJob.java:359)
+	at org.eclipse.core.runtime.jobs.Job.join(Job.java:531)
+	at org.eclipse.jdt.ls.core.internal.JobHelpers.flushProcessingQueues(JobHelpers.java:119)
+	at org.eclipse.jdt.ls.core.internal.JobHelpers.waitForJobsToComplete(JobHelpers.java:96)
+	at org.eclipse.jdt.ls.core.internal.JobHelpers.waitForJobsToComplete(JobHelpers.java:57)
+	at org.eclipse.jdt.ls.core.internal.managers.StandardProjectsManager$1.run(StandardProjectsManager.java:140)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 06:35:29.330
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 1 0 2026-07-02 06:35:29.378
+!MESSAGE executing callback sts4.classpath.XJczhoCt FAILED
+
+!ENTRY org.springframework.tooling.jdt.ls.extension 4 0 2026-07-02 06:35:29.378
+!MESSAGE org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request workspace/executeClientCommand failed with message: command 'sts4.classpath.XJczhoCt' not found
+!STACK 0
+java.util.concurrent.CompletionException: org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request workspace/executeClientCommand failed with message: command 'sts4.classpath.XJczhoCt' not found
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.reportJoin(CompletableFuture.java:457)
+	at java.base/java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2139)
+	at org.eclipse.jdt.ls.core.internal.JavaClientConnection.executeClientCommand(JavaClientConnection.java:89)
+	at org.springframework.tooling.jdt.ls.extension.ClasspathListenerHandler$1.executeClientCommand(ClasspathListenerHandler.java:34)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.bufferMessage(SendClasspathNotificationsJob.java:164)
+	at org.springframework.tooling.jdt.ls.commons.classpath.SendClasspathNotificationsJob.run(SendClasspathNotificationsJob.java:146)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request workspace/executeClientCommand failed with message: command 'sts4.classpath.XJczhoCt' not found
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:220)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:204)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 08:05:47.112
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 08:05:47.115
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 08:05:47.129
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-02 08:05:47.134
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:
+!SESSION 2026-07-07 09:06:17.193 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=25.0.2
+java.vendor=SAP SE
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Framework arguments:  --pipe=/tmp/lsp-bbdd4585d41a8e7c885c5b39ffdd102a.sock
+Command-line arguments:  -data /home/user/.vscode/data/User/workspaceStorage/175c8e91/redhat.java/jdt_ws --pipe=/tmp/lsp-bbdd4585d41a8e7c885c5b39ffdd102a.sock
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:19.311
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:19.453
+!MESSAGE Started org.eclipse.buildship.core 103ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:19.454
+!MESSAGE Started org.eclipse.m2e.core 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:19.680
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:19.773
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:19.776
+!MESSAGE Initializing JDT Language Server (Standard)
+	- Version: 1.57.0-SNAPSHOT (OSGi 1.57.0.202602250925)
+	- Git Commit: 3a4b733 - Changelog for 1.57.0
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.505
+!MESSAGE ProjectRegistryRefreshJob finished 1051ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.577
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.577
+!MESSAGE Non-Static Commands: [java.project.import, java.project.changeImportedProjects, java.navigate.openTypeHierarchy, java.project.resolveStackTraceLocation, java.edit.handlePasteEvent, java.edit.stringFormatting, java.project.getSettings, java.project.resolveWorkspaceSymbol, java.project.upgradeGradle, java.project.createModuleInfo, java.vm.getAllInstalls, java.edit.organizeImports, java.project.refreshDiagnostics, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.updateSettings, java.project.getAll, java.reloadBundles, java.project.isTestFile, java.project.resolveText, java.project.getClasspaths, java.navigate.resolveTypeHierarchy, java.getTroubleshootingInfo, java.edit.smartSemicolonDetection, java.project.updateSourceAttachment, java.project.updateClassPaths, java.decompile, java.protobuf.generateSources, java.project.resolveSourceAttachment, java.project.updateJdk, java.project.addToSourcePath, java.completion.onDidSelect]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.577
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.577
+!MESSAGE Non-Static Commands: [vscode.java.checkProjectSettings, vscode.java.isOnClasspath, vscode.java.fetchUsageData, vscode.java.validateLaunchConfig, vscode.java.resolveInlineVariables, vscode.java.resolveClassFilters, vscode.java.resolveMainMethod, vscode.java.resolveClasspath, vscode.java.resolveBuildFiles, vscode.java.resolveMainClass, vscode.java.updateDebugSettings, vscode.java.resolveSourceUri, vscode.java.fetchPlatformSettings, vscode.java.buildWorkspace, vscode.java.startDebugSession, vscode.java.inferLaunchCommandLength, vscode.java.resolveElementAtSelection, vscode.java.resolveJavaExecutable]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Static Commands: [sts.java.addClasspathListener, sts.java.removeClasspathListener]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Non-Static Commands: [sts.java.javadoc]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Static Commands: [sts.java.type]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Non-Static Commands: [sts.java.javadocHoverLink]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.578
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.579
+!MESSAGE Non-Static Commands: [sts.java.location]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.579
+!MESSAGE Static Commands: [sts.java.search.packages, sts.java.search.types]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.579
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.579
+!MESSAGE Static Commands: [sts.java.hierarchy.supertypes, sts.java.hierarchy.subtypes]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.579
+!MESSAGE Non-Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.579
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.579
+!MESSAGE Non-Static Commands: [sts.java.code.completions]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.580
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.580
+!MESSAGE Non-Static Commands: [sts.project.gav]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.580
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.580
+!MESSAGE Non-Static Commands: [java.project.refreshLib, java.project.checkImportStatus, java.project.list, java.project.generateJar, java.project.getMainClasses, java.project.getImportClassContent, java.getPackageData, java.project.getDependencies, java.resolvePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.580
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.580
+!MESSAGE Non-Static Commands: [vscode.java.test.jacoco.getCoverageDetail, vscode.java.test.findJavaProjects, vscode.java.test.findTestPackagesAndTypes, vscode.java.test.findTestTypesAndMethods, vscode.java.test.resolvePath, vscode.java.test.findTestLocation, vscode.java.test.get.testpath, vscode.java.test.findDirectTestChildrenForClass, vscode.java.test.navigateToTestOrTarget, vscode.java.test.junit.argument, vscode.java.test.generateTests]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.580
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.581
+!MESSAGE Non-Static Commands: [java.maven.initializeSearcher, java.maven.searchArtifact, java.maven.addDependency, java.maven.controlContext]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.593
+!MESSAGE RepositoryRegistryUpdateJob finished 0ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.604
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.604
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.651
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.675
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.697
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.707
+!MESSAGE Importers: GradleProjectImporter, MavenProjectImporter, EclipseProjectImporter, InvisibleProjectImporter
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.738
+!MESSAGE Workspace initialized in 145ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.746
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.795
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.796
+!MESSAGE >> registerWatchers'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:06:20.797
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:34:05.497
+!MESSAGE >> shutdown
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:34:05.551
+!MESSAGE >> exit
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:34:05.552
+!MESSAGE Shutdown received... waking up main thread
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-07-07 09:34:05.557
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is stopping:

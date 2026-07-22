@@ -1,0 +1,12 @@
+GET http://localhost:4004/demo/Books
+
+###
+POST http://localhost:4004/demo/Books
+Content-Type: application/json
+
+{
+  "ID": 99,
+  "title": "The Great Gatsby",
+  "stock": 90,
+  "status": "B"
+}

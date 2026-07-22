@@ -1,0 +1,16 @@
+using com.acc.selectincds as my from '../db/schema';
+service PartnersService @(path:'/browse'){
+  entity Partners as projection on my.BusinessPartnerEntity;
+  entity Partners2 as select from my.BusinessPartnerEntity{
+    id,name,country
+  };
+
+  entity Partners3 as select from my.BusinessPartnerEntity{*};
+
+  entity USACustomers as select from my.BusinessPartnerEntity{
+    id,name,country
+  }where country = 'USA';
+
+  entity HomelessCustomers as select from my.BusinessPartnerEntity{*}
+  
+}

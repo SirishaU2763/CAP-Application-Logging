@@ -1,0 +1,6 @@
+ID,status,totalAmount,customerID
+1,Pending,1500.50,101
+2,Shipped,2750.00,102
+3,Delivered,980.75,103
+4,Pending,4200.00,104
+5,Cancelled,650.25,105

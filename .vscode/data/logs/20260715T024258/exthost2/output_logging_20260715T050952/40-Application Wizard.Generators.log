@@ -1,0 +1,11 @@
+   create SAP-Config-1784104662050.json
+ conflict manageorders/xs-security.json
+    force manageorders/xs-security.json
+          
+No change to package.json was detected. No package manager install will be executed.
+          [2026-07-15 08:40:11] ERROR: An error occurred reading CAP service metadata: CatalogService. For more information, view the logs..
+          [2026-07-15 08:40:11] ERROR: {}
+          [2026-07-15 08:43:06] ERROR: An error occurred reading CAP service metadata: CatalogService. For more information, view the logs..
+          [2026-07-15 08:43:06] ERROR: {}
+          [2026-07-15 08:46:38] ERROR: An error occurred reading CAP service metadata: CatalogService. For more information, view the logs..
+          [2026-07-15 08:46:38] ERROR: {}

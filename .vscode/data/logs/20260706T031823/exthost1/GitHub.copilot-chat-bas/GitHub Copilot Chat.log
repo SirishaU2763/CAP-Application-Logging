@@ -1,0 +1,141 @@
+2026-07-06 03:20:30.490 [error] PermissiveAuthRequiredError: Permissive authentication is required
+    at OctoKitService.getCopilotAgentModels (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:372836:15)
+    at async Promise.allSettled (index 1)
+    at CopilotCloudSessionsProvider.provideChatSessionProviderOptions (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:428476:53)
+    at iS.$provideChatSessionProviderOptions (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:144:68570)
+2026-07-06 03:20:30.558 [error] [CopilotCLISession] Failed to fetch models: Error: Failed to get token for auth info
+2026-07-06 03:20:34.251 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:20:34.251 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:22:46.745 [error] [AsyncCompletionManager] [9d0f995c-1c44-4434-91b0-63a911e1907f] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:23:14.224 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:24:24.217 [error] [AsyncCompletionManager] [54b323b0-e826-4d25-abea-6b1754df1117] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:24:47.445 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:24:58.152 [error] [AsyncCompletionManager] [f177de98-efe7-4493-8948-527f5d0e3cdc] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:24:58.553 [error] [AsyncCompletionManager] [18dc2951-2992-4c16-ba55-5f7e02595a6f] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:24:59.354 [error] [AsyncCompletionManager] [49b72432-cac8-49e0-b9cf-958c6f7e01c1] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:25:49.112 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:27:34.316 [error] [AsyncCompletionManager] [777e650a-4db5-4b68-946e-5a927d82d9ea] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:27:36.813 [error] [AsyncCompletionManager] [0d9bcd55-db57-4c20-8cd2-a2070f5c2797] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:27:37.661 [error] [AsyncCompletionManager] [d6f20891-d563-4e23-8cc1-f7e092393be0] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:27:41.050 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:28:43.045 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:29:25.469 [error] [AsyncCompletionManager] [73f923d4-42fc-44ac-a39e-eaf924de4966] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:29:55.765 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:30:11.839 [error] [AsyncCompletionManager] [fec9d005-23d7-4a13-ad5a-62cd48c032ec] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:30:36.200 [error] [AsyncCompletionManager] [78907698-c4f5-4903-822e-98ad208ac12a] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444008:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520695:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520669:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536024:56
+2026-07-06 03:31:31.050 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:32:34.642 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 03:34:01.692 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 04:29:09.090 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 04:34:03.900 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-06 05:29:11.556 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.

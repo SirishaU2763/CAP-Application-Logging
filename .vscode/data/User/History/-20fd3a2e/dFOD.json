@@ -1,0 +1,20 @@
+{
+  "VCAP_SERVICES": {
+    "hana": [
+      {
+        "name": "HanaDemo-hdi",
+        "instance_name": "HanaDemo-hdi",
+        "label": "hana",
+        "plan": "hdi-shared",
+        "credentials": {
+          "host": "ec6bc253-956b-48a8-944b-4c749c4616f4.hna1.prod-us10.hanacloud.ondemand.com",
+          "port": "443",
+          "user": "HANADEMO_HDI_HANADEMO_DB_DEPLOYER_1_6F5O3X235XKMCW0ETXQXKDPK3_RT",
+          "password": "^,f^peMv7|!M3{E((WvtN6w1A[H(2 =ok~BjvA3M+P=vELEE8DN!Fd+(LPp=@22G_JRP*[M&PxYnK=x 6!dakVGhf9</:=JsFaBRY]@#/o53(+o7.D~)Lc=0mm59g59#",
+          "driver": "com.sap.db.jdbc.Driver",
+          "url": "jdbc:sap://ec6bc253-956b-48a8-944b-4c749c4616f4.hna1.prod-us10.hanacloud.ondemand.com:443?encrypt=true&validateCertificate=true&currentschema=HANADEMO_HDI_HANADEMO_DB_DEPLOYER_1"
+        }
+      }
+    ]
+  }
+}

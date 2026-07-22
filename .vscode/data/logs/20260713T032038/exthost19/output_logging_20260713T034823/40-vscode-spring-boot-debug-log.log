@@ -1,0 +1,11 @@
+Activating 'vscode-spring-boot' extension
+Trying to use "spring-boot.ls.java.home" value: /home/user/.asdf-inst/installs/java/sapmachine-25.0.2
+Found java executable: /local/asdf-inst-inbox-runtime/installs/java/sapmachine-25.0.2/bin/java
+isJavaEightOrHigher => true
+Redirecting server logs to /dev/null
+Disabling server log output. No more output will be sent after this.
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/extbin/local/openvscode-server/extensions/vscode-spring-boot-2.0.1/language-server/lib/guava-31.1-jre.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[Error - 3:49:37 AM] Server process exited with code 0.

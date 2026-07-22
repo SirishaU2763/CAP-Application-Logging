@@ -1,0 +1,22 @@
+{
+    "folders": [
+        {
+            "path": "CAPDemoXSUAA"
+        },
+        {
+            "name": "XSUAADemo",
+            "path": "XSUAADemo"
+        },
+        {
+            "name": "NorthWindProj",
+            "path": "NorthWindProj"
+        },
+        {
+            "name": "manageorders",
+            "path": "manageorders"
+        }
+    ],
+    "settings": {
+        "SAP HANA Project Explorer.bind.confirm automatic undeployment": false
+    }
+}

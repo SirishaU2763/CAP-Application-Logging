@@ -1,0 +1,4 @@
+namespace demo;
+entity {
+    
+}

@@ -1,0 +1,12 @@
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemo/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-13T03:54:04.067Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not parse .env file: The module path \"/home/user/projects/CAPDemo/gen/db\" is not a valid CAP DB module path.",
+  "time": "2026-07-13T03:55:27.303Z"
+}

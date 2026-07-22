@@ -1,0 +1,26 @@
+{
+  "exception": "Service instance creation failed: The service instance name is taken: HanaDemo-hdi.",
+  "info": {
+    "allowCreate": {
+      "name": "HanaDemo-hdiHanaDemo-db-deployer-ws-es68e",
+      "plan": "hdi-shared",
+      "serviceName": "hana",
+      "tag": "mta-resource-name:HanaDemo-db"
+    },
+    "name": "hanatrial,hana",
+    "plan": "hdi-shared",
+    "prompt": "Select a service instance",
+    "serviceKeyName": "SharedDevKey",
+    "serviceKeyParam": {
+      "permissions": [
+        "development"
+      ]
+    },
+    "tag": "mta-resource-name:HanaDemo-db"
+  },
+  "label": "Cloud Foundry Tools.commands",
+  "level": "error",
+  "message": "createService: create instance <HanaDemo-hdi> failed",
+  "time": "2026-07-07T07:20:37.315Z",
+  "ups": false
+}

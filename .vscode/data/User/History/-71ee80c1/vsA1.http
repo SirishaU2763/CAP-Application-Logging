@@ -1,0 +1,17 @@
+GET http://localhost:4004/odata/v4/catalog/users
+
+###
+GET http://localhost:4004/odata/v4/catalog/projects
+
+###
+POST http://localhost:4004/odata/v4/catalog/users
+Content-Type: application/json
+
+{
+    "ID":300,
+    "name":"test",
+    "email":"test@example.com"
+}
+
+###
+GET http://localhost:4004/odata/v4/catalog/users(300)

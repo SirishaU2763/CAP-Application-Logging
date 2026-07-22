@@ -1,0 +1,89 @@
+2026-07-08 14:49:38.131 [error] PermissiveAuthRequiredError: Permissive authentication is required
+    at OctoKitService.getCopilotAgentModels (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:372881:15)
+    at async Promise.allSettled (index 1)
+    at CopilotCloudSessionsProvider.provideChatSessionProviderOptions (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:428521:53)
+    at iS.$provideChatSessionProviderOptions (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:144:68570)
+2026-07-08 14:49:38.141 [error] [CopilotCLISession] Failed to fetch models: Error: Failed to get token for auth info
+2026-07-08 14:49:41.412 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 14:49:41.412 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 15:33:58.127 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 16:03:28.800 [error] Server error: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 16:03:28.806 [error] Request Failed: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 16:03:33.787 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 16:05:18.824 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 16:07:08.627 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 16:48:12.135 [error] Server error: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 16:48:12.135 [error] Request Failed: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 16:48:17.187 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 16:59:55.181 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 16:59:55.181 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:01:02.647 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:02:34.241 [error] Server error: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 17:02:34.241 [error] Request Failed: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 17:02:39.627 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:19:44.127 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:46:28.567 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:46:29.826 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:49:06.367 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:50:28.476 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:50:42.311 [error] [AsyncCompletionManager] [c364cd82-3f5d-4424-bfee-1994083bddab] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444053:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520740:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520714:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536069:56
+2026-07-08 17:52:06.806 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 17:54:12.384 [error] Server error: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 17:54:12.384 [error] Request Failed: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 17:54:17.686 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:02:15.651 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:02:15.651 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:02:18.591 [error] [AsyncCompletionManager] [a9ee62ce-b601-4150-813a-2f92c3cb924b] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444053:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520740:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520714:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536069:56
+2026-07-08 18:02:21.335 [error] [AsyncCompletionManager] [3efdc380-9663-44fd-af04-6311dae5953d] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444053:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520740:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520714:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536069:56
+2026-07-08 18:04:30.896 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:04:48.255 [error] [AsyncCompletionManager] [52f77a13-2f27-4a6b-a6a3-756840f15edf] Request errored with DOMException [AbortError]: This operation was aborted
+    at new DOMException (node:internal/per_context/domexception:66:5)
+    at AbortController.abort (node:internal/abort_controller:504:18)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:444053:14
+    at CallbackList.invoke (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242011:36)
+    at _Emitter.fire (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242070:34)
+    at MutableToken2.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242125:27)
+    at CancellationTokenSource13.cancel (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:242160:23)
+    at AsyncCompletionManager.cancelRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520740:38)
+    at AsyncCompletionManager.getFirstMatchingRequest (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:520714:14)
+    at /local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:536069:56
+2026-07-08 18:05:42.226 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:16:10.275 [error] Server error: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 18:16:10.275 [error] Request Failed: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 18:16:15.486 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:30:54.954 [error] Server error: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 18:30:54.954 [error] Request Failed: 400 {"error":{"message":"The requested model is not supported.","code":"model_not_supported","param":"model","type":"invalid_request_error"}}
+2026-07-08 18:31:00.208 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:39:00.866 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:39:08.441 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-08 18:40:17.066 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.

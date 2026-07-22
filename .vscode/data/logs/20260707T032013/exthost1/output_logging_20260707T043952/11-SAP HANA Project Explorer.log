@@ -1,0 +1,204 @@
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:45:45.636Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:45:45.638Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:48:08.618Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:48:08.619Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:48:16.983Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:48:16.983Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:48:33.330Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:48:33.330Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:48:42.371Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:48:42.372Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:48:49.270Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:48:49.271Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:48:53.342Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:48:53.343Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:48:57.880Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:48:57.881Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:49:01.634Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:49:01.635Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:49:05.486Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:49:05.487Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:49:08.597Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:49:08.597Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T04:50:02.622Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana/gen/db'",
+  "time": "2026-07-07T04:50:02.622Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "The token expired, was revoked, or the token ID is incorrect. Please log back in to re-authenticate.\n",
+  "time": "2026-07-07T04:50:11.134Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T05:04:00.201Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana1/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana1/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T05:08:14.873Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana1/gen/db'",
+  "time": "2026-07-07T05:08:14.874Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana1/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana1/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T05:11:55.657Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana1/gen/db'",
+  "time": "2026-07-07T05:11:55.657Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana2/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana2/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T05:14:16.745Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana2/gen/db'",
+  "time": "2026-07-07T05:14:16.746Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not read content from \"/home/user/projects/WithHana2/gen/db/src/.hdiconfig\" path: ENOENT: no such file or directory, open '/home/user/projects/WithHana2/gen/db/src/.hdiconfig'",
+  "time": "2026-07-07T05:14:48.564Z"
+}
+{
+  "label": "hana-project-explorer",
+  "level": "error",
+  "message": "Could not compute module folders and files, ENOENT: no such file or directory, stat '/home/user/projects/WithHana2/gen/db'",
+  "time": "2026-07-07T05:14:48.565Z"
+}

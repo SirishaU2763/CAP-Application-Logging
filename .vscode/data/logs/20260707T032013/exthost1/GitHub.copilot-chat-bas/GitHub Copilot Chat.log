@@ -1,0 +1,10 @@
+2026-07-07 04:40:12.023 [error] PermissiveAuthRequiredError: Permissive authentication is required
+    at OctoKitService.getCopilotAgentModels (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:372836:15)
+    at async Promise.allSettled (index 1)
+    at CopilotCloudSessionsProvider.provideChatSessionProviderOptions (/local/source/openvscode-server/extensions/copilot-chat-bas/dist/extension.js:428476:53)
+    at iS.$provideChatSessionProviderOptions (file:///extbin/local/openvscode-server/out/vs/workbench/api/node/extensionHostProcess.js:144:68570)
+2026-07-07 04:40:12.034 [error] [CopilotCLISession] Failed to fetch models: Error: Failed to get token for auth info
+2026-07-07 04:40:15.704 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-07 04:40:15.704 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-07 04:48:11.344 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
+2026-07-07 04:48:18.504 [error] Error getting a session: Error: Timed out waiting for authentication provider 'microsoft' to register.
